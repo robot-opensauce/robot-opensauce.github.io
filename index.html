@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenSauce · From My Robot to Yours</title>
+  <meta name="description" content="Coding agents distill robot development experience into readable task skills and adapt them to new robots without demonstrations or training." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/opensauce-mark-color.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="nav-brand" href="#top"><img src="assets/images/opensauce-mark-white.svg" alt="" />OpenSauce</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#hard">Hard Tasks</a>
+      <a href="#demos">Demos</a>
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#principles">Findings</a>
+      <a href="#opensource">Open Source</a>
+      <a href="#community">Community</a>
+      <a href="#team">Team</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+  </header>
+
+  <nav class="rail" id="rail" aria-label="Page progress"></nav>
+
+  <section class="hero" id="top">
+    <video class="hero-video" id="hero-video" muted loop playsinline preload="auto"></video>
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title"></h1>
+      <p class="hero-subtitle" id="hero-subtitle"></p>
+      <p class="hero-tagline" id="hero-tagline"></p>
+      <div class="hero-authors" id="hero-authors"></div>
+      <div class="hero-links" id="hero-links"></div>
+    </div>
+    <div class="hero-caption mono" id="hero-caption"></div>
+    <a class="scroll-cue" href="#overview" aria-label="Scroll to overview"><span></span></a>
+  </section>
+
+  <main>
+    <section class="section" id="overview">
+      <div class="wrap">
+        <div class="eyebrow mono">01 · Overview</div>
+        <h2 class="section-title reveal">Share the recipe, not the weights.</h2>
+        <p class="section-lede reveal">A cook who moves to a new kitchen does not learn to cook again: the recipe carries the experience, and the cook adapts it to the stove at hand. OpenSauce does the same for robots.</p>
+        <div class="analogy-row reveal" id="analogy-row"></div>
+        <div class="tldr reveal" id="tldr"></div>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt section-hard" id="hard">
+      <div class="wrap">
+        <div class="eyebrow mono">02 · Beyond learned policies</div>
+        <h2 class="section-title reveal" id="hard-title"></h2>
+        <p class="section-lede reveal" id="hard-lede"></p>
+        <div class="hard-grid" id="hard-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="demos">
+      <div class="wrap">
+        <div class="eyebrow mono">03 · Demos</div>
+        <h2 class="section-title reveal">One skill, many robots.</h2>
+        <p class="section-lede reveal">Frozen skills adapted by a local coding agent on platforms they were never developed on: across simulators, from simulation to a real robot, and between real robots.</p>
+        <figure class="figure figure-dark reveal" id="routes-figure"></figure>
+        <div class="filters reveal" id="demo-filters" role="tablist"></div>
+        <div class="demo-grid" id="demo-grid"></div>
+
+        <div class="walk reveal" id="walk">
+          <div class="walk-head">
+            <h3>Agent-in-the-loop walkthrough</h3>
+            <span class="muted">From receiving a skill to an autonomous rollout</span>
+          </div>
+          <div class="walk-body">
+            <div class="walk-media" id="walk-media"></div>
+            <ol class="walk-chapters" id="walk-chapters"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="method">
+      <div class="wrap">
+        <div class="eyebrow mono">04 · Method</div>
+        <h2 class="section-title reveal">Separate what transfers from what is platform-specific.</h2>
+        <p class="section-lede reveal">Like skills and the Model Context Protocol for software agents, a shared <em>task skill</em> carries the experience, and a local <em>environment MCP</em> describes the robot it lands on.</p>
+        <div class="split reveal" id="split"></div>
+        <div class="steps" id="steps"></div>
+        <figure class="figure figure-light reveal" id="method-figure"></figure>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="wrap">
+        <div class="eyebrow mono">05 · Results</div>
+        <h2 class="section-title reveal">Cheaper to adapt. More reliable once adapted.</h2>
+        <p class="section-lede reveal" id="protocol"></p>
+        <div class="card card-wide reveal">
+          <h3>Cross-platform transfer</h3>
+          <p class="muted small">Mean adaptation cost and success on independent test trials, the same coding agent with and without a task skill. Each task group is weighted equally.</p>
+          <div class="table-wrap" id="transfer"></div>
+        </div>
+        <div class="results">
+          <div class="card reveal">
+            <h3>Skills vs. learned policies</h3>
+            <p class="muted small">Success rate (%) on independent test trials.</p>
+            <div id="compare"></div>
+          </div>
+          <div class="card reveal" id="models"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="principles">
+      <div class="wrap">
+        <div class="eyebrow mono">06 · Findings from distillation</div>
+        <h2 class="section-title reveal">How a skill is distilled matters as much as what it contains.</h2>
+        <p class="section-lede reveal" id="findings-lede"></p>
+        <div class="principles" id="principle-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="opensource">
+      <div class="wrap">
+        <div class="eyebrow mono">07 · Open Source</div>
+        <h2 class="section-title reveal">Built by the community, for the community.</h2>
+        <div class="os">
+          <div class="os-statement reveal" id="os-statement"></div>
+          <dl class="os-info reveal" id="os-info"></dl>
+        </div>
+        <div class="os-pillars" id="os-pillars"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="community">
+      <div class="wrap">
+        <div class="eyebrow mono">08 · Community</div>
+        <h2 class="section-title reveal" id="community-title"></h2>
+        <p class="section-lede reveal" id="community-lede"></p>
+        <div class="channels" id="channels"></div>
+        <div class="asks" id="asks"></div>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="wrap">
+        <div class="eyebrow mono">09 · Team</div>
+        <h2 class="section-title reveal">OpenSauce Team</h2>
+        <div class="team" id="team-grid"></div>
+        <div class="affiliations reveal" id="affiliations"></div>
+        <p class="ack muted reveal" id="ack"></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="bibtex">
+      <div class="wrap">
+        <div class="eyebrow mono">10 · Citation</div>
+        <h2 class="section-title reveal">BibTeX</h2>
+        <div class="bib reveal">
+          <button class="btn btn-ghost" id="copy-bib">Copy</button>
+          <pre class="mono" id="bib"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>OpenSauce · From My Robot to Yours</span>
+      <span class="muted">An academic, community-oriented open-source project.</span>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+    <video id="lightbox-video" controls playsinline></video>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
