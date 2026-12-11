@@ -258,8 +258,8 @@ window.SITE = {
   team: [
     { role: 'Project Leader', people: ['Peiyan Li'] },
     { role: 'Core Contributors', people: ['Peiyan Li', 'Tianyi Xia', 'Yunfan Lou', 'Yutao Wang', 'Xiyu Zhu'] },
-    { role: 'Contributors', links: false, people: ['Tianle Jin', 'Chengdong Xu', 'Zihan Wang', 'Zeding Li', 'Junjian Chi', 'Qisen Ma', 'Wenke Xia', 'Zhi Wang', 'Wen Ye', 'Yixiang Chen', 'Jiabing Yang', 'Yuan Xu', 'Yuze Zhu', 'Yide Guan', 'Wenxuan Song', 'Qiwei Li', 'Jun Guo', 'Pinxin Liu', 'Yingdong Hu', 'Dong An', 'Keji He', 'Chenyang Si', 'Shiyu Huang', 'Zhibo Pang', 'Sizhe An', 'Xiao Ma'] },
-    { role: 'Advisors', people: ['Hanwu Liu', 'Yan Huang', 'Liang Wang', 'Tao Kong', 'Baoqiu Cui', 'Tieniu Tan'] },
+    { role: 'Contributors', links: false, people: ['Tianle Jin', 'Chengdong Xu', 'Zihan Wang', 'Zeding Li', 'Junjian Chi', 'Qisen Ma', 'Wenke Xia', 'Zhi Wang', 'Wen Ye', 'Yixiang Chen', 'Jiabing Yang', 'Yuan Xu', 'Yuze Zhu', 'Yide Guan', 'Wenxuan Song', 'Qiwei Li', 'Jun Guo', 'Pinxin Liu', 'Yingdong Hu', 'Dong An', 'Keji He', 'Chenyang Si', 'Shiyu Huang', 'Zhibo Pang', 'Sizhe An'] },
+    { role: 'Advisors', people: ['Shanghang Zhang', 'Hanwu Liu', 'Yan Huang', 'Liang Wang', 'Tao Kong', 'Baoqiu Cui', 'Tieniu Tan'] },
     { role: 'Sponsor', links: false, people: ['Baoqiu Cui'] },
   ],
   // Personal homepage for each name (one entry per person, used in every role they appear in).
@@ -295,7 +295,7 @@ window.SITE = {
     'Shiyu Huang': 'https://mm-lab.cn/hsy',
     'Zhibo Pang': 'https://scholar.google.com/citations?user=S14M7yMAAAAJ&hl=en',
     'Sizhe An': 'https://scholar.google.com/citations?user=l0XPLQcAAAAJ&hl=zh-CN',
-    'Xiao Ma': 'https://yusufma03.github.io/',
+    'Shanghang Zhang': 'https://pkuhmi.com/lab',
     'Hanwu Liu': '',
     'Yan Huang': 'https://yanrockhuang.github.io/',
     'Liang Wang': 'https://scholar.google.com/citations?user=8kzzUboAAAAJ&hl=zh-CN',
@@ -319,7 +319,7 @@ window.SITE = {
       ['Shandong University', 'school/SDU.png'], ['HKUST', 'school/HKUST.png', 'lift-ink'],
     ],
     companies: [
-      ['Roban AI', 'company/RobanAI.png', 'light-wordmark'], ['Xiaomi', 'company/Xiaomi.png'], ['ByteDance', 'company/ByteDance.png', 'lift-ink'],
+      ['Roban AI', 'company/RobanAI.png', 'light-wordmark'], ['Xiaomi', 'company/Xiaomi.png'],
       ['NVIDIA', 'company/NVIDIA-dark.svg'], ['Rhoda AI', 'company/RhodaAI-dark.svg'], ['Amazon', 'company/Amazon-dark.svg'],
       ['Spirit AI', 'company/Spirit.png', 'reverse'], ['FiveAges', 'company/FiveAges.png'], ['AGIBOT', 'company/AGIBOT-dark.png'],
       ['Meituan', 'company/Meituan.png', 'light-wordmark'], ['Alibaba Group', 'company/AlibabaGroup.png'],
@@ -334,7 +334,7 @@ window.SITE = {
     and Ma, Qisen and Xia, Wenke and Wang, Zhi and Ye, Wen and Chen, Yixiang and Yang, Jiabing
     and Xu, Yuan and Zhu, Yuze and Guan, Yide and Song, Wenxuan and Li, Qiwei and Guo, Jun
     and Liu, Pinxin and Hu, Yingdong and An, Dong and He, Keji and Si, Chenyang
-    and Huang, Shiyu and Pang, Zhibo and An, Sizhe and Ma, Xiao and Liu, Hanwu
+    and Huang, Shiyu and Pang, Zhibo and An, Sizhe and Zhang, Shanghang and Liu, Hanwu
     and Huang, Yan and Wang, Liang and Kong, Tao and Cui, Baoqiu and Tan, Tieniu},
   year = {2026},
   eprint = {2612.17072},
