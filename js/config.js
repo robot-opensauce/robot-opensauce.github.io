@@ -8,7 +8,7 @@ window.SITE = {
   byline: 'OpenSauce Team',
 
   links: [
-    { label: 'arXiv', icon: 'arxiv', url: '' },
+    { label: 'arXiv', icon: 'arxiv', url: 'https://arxiv.org/pdf/2612.17072' },
     { label: 'Report', icon: 'paper', url: 'assets/report/OpenSauce_1210.pdf' },
     { label: 'Skill Hub', icon: 'hub', url: 'https://robot-opensauce.com/' },
     { label: 'Community', icon: 'chat', url: '#community' },
