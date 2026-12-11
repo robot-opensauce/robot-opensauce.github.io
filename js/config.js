@@ -197,7 +197,7 @@ window.SITE = {
     // Empty url renders as plain text.
     info: [
       { k: 'Report', v: 'OpenSauce_1210.pdf', url: 'assets/report/OpenSauce_1210.pdf' },
-      { k: 'arXiv', v: 'arXiv:XXXX.XXXXX', url: '' },
+      { k: 'arXiv', v: 'arXiv:2612.17072', url: 'https://arxiv.org/pdf/2612.17072' },
       { k: 'Skill Hub', v: 'robot-opensauce.com', url: 'https://robot-opensauce.com/' },
       { k: 'License', v: 'Apache 2.0', url: 'https://www.apache.org/licenses/LICENSE-2.0' },
       { k: 'Contact', v: 'robot.opensauce@gmail.com', url: 'mailto:robot.opensauce@gmail.com' },
