@@ -327,11 +327,19 @@ window.SITE = {
   },
   acknowledgement: 'We especially thank Roban AI for their generous support of this project, including AI tokens, real robots, experimental venues and computing resources.',
 
-  // Fill in the arXiv id once the preprint is posted.
-  bibtex: `@article{opensauce,
-  title   = {From My Robot to Yours: Turning Local Experience into Transferable Robot Skills},
-  author  = {Li, Peiyan and Xia, Tianyi and Lou, Yunfan and Wang, Yutao and Zhu, Xiyu and others},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {20XX}
+  bibtex: `@misc{opensauce,
+  title = {{From My Robot to Yours: Turning Local Experience into Transferable Robot Skills}},
+  author = {Li, Peiyan and Xia, Tianyi and Lou, Yunfan and Wang, Yutao and Zhu, Xiyu
+    and Jin, Tianle and Xu, Chengdong and Wang, Zihan and Li, Zeding and Chi, Junjian
+    and Ma, Qisen and Xia, Wenke and Wang, Zhi and Ye, Wen and Chen, Yixiang and Yang, Jiabing
+    and Xu, Yuan and Zhu, Yuze and Guan, Yide and Song, Wenxuan and Li, Qiwei and Guo, Jun
+    and Liu, Pinxin and Hu, Yingdong and An, Dong and He, Keji and Si, Chenyang
+    and Huang, Shiyu and Pang, Zhibo and An, Sizhe and Ma, Xiao and Liu, Hanwu
+    and Huang, Yan and Wang, Liang and Kong, Tao and Cui, Baoqiu and Tan, Tieniu},
+  year = {2026},
+  eprint = {2612.17072},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2612.17072}
 }`,
 };

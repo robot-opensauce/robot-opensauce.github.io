@@ -41,11 +41,11 @@ WeChat group QR codes expire after 7 days and stop accepting scans once a group 
 
 ## Results and figures
 
-Numbers in `headline`, `transferTable`, `comparison`, `models` and `principles` follow the OpenSauce technical report (Overleaf, commit 7e4e852). `null` renders as "TBD". Figures in `assets/images/` (`overview.png` = paper teaser, `transfer-routes.jpg` = skill-transfer figure) are rendered from the paper PDFs; the affiliation list follows the paper's `authors.tex`. University emblems are taken from the paper's logo assets. Spirit AI uses its official wordmark and symbol as shown on the OpenSauce Community page.
+Numbers in `headline`, `transferTable`, `comparison`, `models` and `principles` follow the [OpenSauce technical report](https://arxiv.org/abs/2612.17072) (Overleaf, commit 7e4e852). `null` renders as "TBD". Figures in `assets/images/` (`overview.png` = paper teaser, `transfer-routes.jpg` = skill-transfer figure) are rendered from the paper PDFs; the affiliation list follows the paper's `authors.tex`. University emblems are taken from the paper's logo assets. Spirit AI uses its official wordmark and symbol as shown on the OpenSauce Community page.
 
 ## Before publishing
 
-- Fill in the arXiv and Code links (empty links render as "soon"), the arXiv id and year in `bibtex`, and the placeholders in `openSource.info`.
+- Fill in the Code link (empty links render as "soon") and the placeholders in `openSource.info`.
 
 ## License
 
