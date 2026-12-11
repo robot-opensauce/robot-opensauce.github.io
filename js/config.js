@@ -185,7 +185,7 @@ window.SITE = {
   // ---------- 07 Open source ----------
   openSource: {
     statement: [
-      'OpenSauce is an academic, community-oriented open-source project. We release the platform and the skill packages used in our experiments under the MIT License. Skills contributed by the community carry the license chosen by their authors.',
+      'OpenSauce is an academic, community-oriented open-source project. We release the platform and the skill packages used in our experiments under the Apache License 2.0. Skills contributed by the community carry the license chosen by their authors.',
       'Anyone is welcome to upload skills, download and adapt them, and contribute reproduction records, failed deployments included. Every contribution stays attributed to its author. Our goal is simple: experience gained in one lab should help developers everywhere.',
     ],
     pillars: [
@@ -199,7 +199,7 @@ window.SITE = {
       { k: 'Report', v: 'OpenSauce_1210.pdf', url: 'assets/report/OpenSauce_1210.pdf' },
       { k: 'arXiv', v: 'arXiv:XXXX.XXXXX', url: '' },
       { k: 'Skill Hub', v: 'robot-opensauce.com', url: 'https://robot-opensauce.com/' },
-      { k: 'License', v: 'MIT', url: 'https://opensource.org/license/mit' },
+      { k: 'License', v: 'Apache 2.0', url: 'https://www.apache.org/licenses/LICENSE-2.0' },
       { k: 'Contact', v: 'robot.opensauce@gmail.com', url: 'mailto:robot.opensauce@gmail.com' },
       { k: 'Community', v: 'WeChat · Feishu · Discord', url: '#community' },
     ],
