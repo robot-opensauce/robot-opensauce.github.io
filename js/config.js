@@ -13,6 +13,7 @@ window.SITE = {
     { label: 'Report', icon: 'paper', url: 'assets/report/OpenSauce_1210.pdf' },
     { label: 'Skill Hub', icon: 'hub', url: 'https://robot-opensauce.com/' },
     { label: 'Community', icon: 'chat', url: '#community' },
+    { label: 'RedNote', icon: 'rednote', url: 'https://www.xiaohongshu.com/explore/6b1ed221000000000b006423?xsec_token=CBW3RokMVcQAk7JMByRL0-OMGMBntIbxktINFRaEYsHNo=&xsec_source=app_share' },
     { label: 'BibTeX', icon: 'quote', url: '#bibtex' },
   ],
 
