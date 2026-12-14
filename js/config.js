@@ -158,7 +158,7 @@ window.SITE = {
       { method: 'FastWAM', note: 'WAM · trained on target demos', values: [53.3, 60.5], ours: false },
       { method: 'OpenSauce', note: 'no demos · no training', values: [100.0, 83.3], ours: true },
     ],
-    footnote: 'On RoboSuite, each baseline used 1,000 demonstrations per task (3,000 in total) and up to 519 GPU-hours (≈ $294). OpenSauce adapted the frozen RoboDojo skills for $0.88 in API cost. Pre-training the baselines on the same RoboDojo source tasks did not close the gap.',
+    footnote: 'On RoboSuite, each baseline used 1,000 demonstrations per task (3,000 in total) and up to 406 GPU-hours (≈ $230). OpenSauce adapted the frozen RoboDojo skills for $0.88 in API cost. Pre-training the baselines on the same RoboDojo source tasks did not close the gap.',
   },
 
   models: {
@@ -240,7 +240,7 @@ window.SITE = {
         title: 'Discord',
         titleZh: 'Discord 社区',
         qr: '',
-        url: 'https://discord.gg/6yY8H4rxh',
+        url: 'https://discord.gg/BPsNSDj6Ja',
         cta: 'Join on Discord',
         note: 'For the international community.',
       },
