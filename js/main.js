@@ -6,6 +6,7 @@
   const ICONS = {
     paper: '<path d="M6 2h8l4 4v16H6z"/><path d="M14 2v4h4M9 12h6M9 16h6"/>',
     arxiv: '<path d="M4 4l16 16M20 4L4 20"/>',
+    hf: '<circle cx="12" cy="11" r="8"/><path d="M9 9h.01M15 9h.01"/><path d="M8.5 12.5a4 4 0 0 0 7 0"/><path d="M3.5 15.5l3 3.5M20.5 15.5l-3 3.5"/>',
     code: '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>',
     hub: '<circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="12" cy="21" r="2"/><path d="M6 7l4 3M18 7l-4 3M12 15v4"/>',
     quote: '<path d="M7 7h4v4H8l-1 4M15 7h4v4h-3l-1 4"/>',
