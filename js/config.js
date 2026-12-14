@@ -225,7 +225,7 @@ window.SITE = {
         qr: 'assets/images/wechat-qr.png',
         url: '',
         note: 'Scan with WeChat to join.',
-        updated: '2026-12-10',
+        updated: '2026-12-14',
       },
       {
         id: 'feishu',
