@@ -235,7 +235,7 @@ window.SITE = {
         url: '',
         cta: 'Open in Feishu',
         note: 'Scan with Feishu to join.',
-        updated: '2026-12-04',
+        updated: '2026-12-15',
       },
       {
         id: 'discord',
